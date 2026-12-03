@@ -1,10 +1,9 @@
 {
   "currentBalance": 599.56,
   "expenses": [
-    {"id":"insurance","name":"Insurance","amount":800,"paid":false},
-    {"id":"insurance","name":"Insurance","amount":800,"paid":false},
-    {"id":"zakat","name":"Zakat","amount":500,"paid":false},
-    {"id":"allowance","name":"Allowance","amount":100,"paid":false},
+    {"id":"insurance","name":"Insurance","amount":null,"paid":false},
+    {"id":"zakat","name":"Zakat","amount":null,"paid":false},
+    {"id":"allowance","name":"Allowance","amount":null,"paid":false},
     {"id":"gas","name":"Gas bill","amount":null,"paid":false},
     {"id":"credit","name":"Credit card payment","amount":null,"paid":false}
   ]
