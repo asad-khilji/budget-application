@@ -1,5 +1,5 @@
 {
-  "currentBalance": 1600,
+  "currentBalance": 599.56,
   "expenses": [
     {"id":"insurance","name":"Insurance","amount":500,"paid":false},
     {"id":"zakat","name":"Zakat","amount":100,"paid":false},
